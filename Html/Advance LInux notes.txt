@@ -1,0 +1,32 @@
+Create a dirextory 
+---------------------------------------
+makdir
+
+
+
+
+
+copy a file 
+---------------------------
+cp source.txt dest.txt 
+----------------------------------
+moving a file to a destionation 
+--------------------------------
+mv file.txt /path/to/destination 
+-------------------------------------------
+
+multi command Line 
+-------------------------
+cat <<EOF >greating .txt
+
+
+--------------------------------------
+handline Errors 
+> stdin= Inpit 
+> stdo
+
+---------------------------------------------------------
+searching in a File(s)
+------------------------------------------------------------
+we can do using grep commond 
+'grep' - Global Regular 
